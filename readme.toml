@@ -21,7 +21,7 @@ content = """
 author = { name = "Oliver Wu", link = "https://github.com/OliverWu515", date = "2025-01" }
 
 [[sections]]
-title = "教材"
+title = "教材和参考书"
 
 [[sections.items]]
 content = """
