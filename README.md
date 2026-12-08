@@ -15,10 +15,10 @@
   - 偶尔以提问方式点名。
     > 文 / [Oliver Wu](https://github.com/OliverWu515)，2025-01
 
-## 教材
-<!-- TOML-SECTION: title="教材" -->
+## 教材和参考书
+<!-- TOML-SECTION: title="教材和参考书" -->
 
-<!-- TOML-ITEM: id="item-教材-1" -->
+<!-- TOML-ITEM: id="item-教材和参考书-1" -->
 
 以讲义为主。可参考：[Oliver Wu & Hye's《非线性与自适应控制》笔记](https://oliverwu.top/nac.html)。
 
